@@ -1,0 +1,16 @@
+[0m14:31:56.534082 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7caa0f8c5cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7caa104923c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7caa107107a0>]}
+
+
+============================== 14:31:56.537207 | 063f27bc-b5ef-4b22-b0af-bd7b37949c22 ==============================
+[0m14:31:56.537207 [info ] [MainThread]: Running with dbt=1.12.8
+[0m14:31:56.537640 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'log_path': 'logs', 'log_format': 'default', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'profiles_dir': '/home/jasil/.dbt', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'printer_width': '80', 'quiet': 'False', 'introspect': 'True', 'target_path': 'None', 'hints_enabled': 'True', 'warn_error': 'None', 'maximum_seed_size_mib': '1', 'debug': 'False', 'version_check': 'True', 'empty': 'None', 'use_colors': 'True', 'static_parser': 'True', 'cache_selected_only': 'False', 'indirect_selection': 'eager', 'invocation_command': 'dbt source freshness', 'write_json': 'True', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m14:31:56.538109 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/jasil/Downloads/walmart1/airflow/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m14:31:56.539122 [debug] [MainThread]: Resource report: {"command_name": "freshness", "command_success": false, "command_wall_clock_time": 0.062069595, "process_in_blocks": "71896", "process_kernel_time": 0.11766, "process_mem_max_rss": "109740", "process_out_blocks": "1424", "process_user_time": 1.152468}
+[0m14:31:56.539694 [debug] [MainThread]: Command `dbt source freshness` failed at 14:31:56.539609 after 0.06 seconds
+[0m14:31:56.539976 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7caa12aaac90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7caa10882150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7caa108826c0>]}
+[0m14:31:56.540270 [debug] [MainThread]: Flushing usage events
+[0m14:31:58.078199 [debug] [MainThread]: An error was encountered while trying to flush usage events
